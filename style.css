@@ -65,7 +65,7 @@ img {
 }
 
 .site-nav a:hover {
-    color: var(--cyan-light);
+    color: var(white);
 }
 
 main {
