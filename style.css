@@ -57,7 +57,7 @@ img {
 }
 
 .site-nav a {
-    color: var(--muted);
+    color: var(--bold);
     font-size: 15px;
     font-weight: 500;
     letter-spacing: 0.05em;
@@ -67,7 +67,7 @@ img {
 .site-nav a:hover {
     color: var(--white);
 
-    color: var(white);
+    color: var(rgb(22, 15, 15));
 
 }
 
