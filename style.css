@@ -33,7 +33,7 @@ img {
     min-height: 70px;
     padding: 10 max(30px, calc((110vw - 1010px) / 4));
     border-bottom: 5px solid var(--line);
-    background: rgba(188, 134, 134, 0.92);
+    background: rgba(white);
     backdrop-filter: blur(10px);
 }
 
@@ -66,6 +66,9 @@ img {
 
 .site-nav a:hover {
     color: var(--white);
+=======
+    color: var(white);
+
 }
 
 main {
