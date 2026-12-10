@@ -4,3 +4,5 @@ About/Contact.html page: There was very low contrast between the text color and 
 Projects/Work.html page: There was very low contrast between the text color and the background color so i changed the text color to white.
 I added proximity to my links so that they were together and people could find them easier.
 I used similarity on my projects so that they were together and people could tell that they were similar.
+I changed the color of the links on my webpage
+I chnaged the code for my text boxes so it had the proper label and id.
